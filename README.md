@@ -138,7 +138,8 @@ Save the completed drawing.
 <img width="1032" height="743" alt="WhatsApp Image 2026-11-29 at 17 51 21" src="https://github.com/user-attachments/assets/d89ef227-5e8c-4a5e-8303-6eebe567659d" />
 
 
-<img width="1032" height="743" alt="WhatsApp Image 2026-11-29 at 17 51 21" src="https://github.com/user-attachments/assets/eb756917-a7d8-41df-8ecc-a7b0899f5461" />
+<img width="922" height="753" alt="Screenshot 2026-11-16 101846" src="https://github.com/user-attachments/assets/f47f3a4c-7257-40b6-bc22-67084a6fb530" />
+
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
