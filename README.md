@@ -135,7 +135,8 @@ Save the completed drawing.
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
-<img width="1032" height="743" alt="WhatsApp Image 2026-11-29 at 17 51 21" src="https://github.com/user-attachments/assets/d89ef227-5e8c-4a5e-8303-6eebe567659d" />
+<img width="1032" height="743" alt="image" src="https://github.com/user-attachments/assets/33bf95a5-157a-47b7-b9c7-bb02babbee67" />
+
 
 
 <img width="922" height="753" alt="Screenshot 2026-11-16 101846" src="https://github.com/user-attachments/assets/f47f3a4c-7257-40b6-bc22-67084a6fb530" />
